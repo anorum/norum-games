@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Electronic Games | The Virtual Boy Color</title>
+  <!-- This line connects our stylesheet (the file that controls how everything looks) -->
+  <link rel="stylesheet" href="style.css">
+  <!-- This makes the little icon in the browser tab a red square (our logo mark) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23e60012'/><text x='50' y='72' font-size='60' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'>E</text></svg>">
+</head>
+<body>
+
+  <!-- ============================================================ -->
+  <!-- HEADER — the bar at the top with the logo and menu links     -->
+  <!-- ============================================================ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#top">
+        <span class="logo-mark">E</span>
+        <span class="logo-text">ELECTRONIC GAMES</span>
+      </a>
+      <nav class="site-nav">
+        <!-- These links jump down the page. The # matches a section's id below. -->
+        <a href="#console">Virtual Boy Color</a>
+        <a href="#games">Games</a>
+        <a href="#news">News</a>
+        <a href="#about">Company</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ============================================================ -->
+  <!-- HERO — the big product announcement at the top of the page   -->
+  <!-- ============================================================ -->
+  <section class="hero" id="console">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <p class="hero-kicker">Electronic Games &times; Nintendo</p>
+        <h1 class="hero-title">Virtual Boy <span class="accent">Color</span></h1>
+        <p class="hero-subtitle">
+          An icon returns. The Virtual Boy is reimagined as a modern
+          head-mounted console — full color, fully wireless,
+          and engineered for 60 hours of play.
+        </p>
+        <div class="hero-badges">
+          <span class="badge">In Development</span>
+          <span class="badge badge-outline">Official Partnership</span>
+        </div>
+      </div>
+
+      <!-- Our console! It's drawn with code (SVG), not a photo.       -->
+      <!-- Click it for a hidden surprise — that lives in script.js.   -->
+      <div class="console-art" id="console-art" title="Virtual Boy Color">
+        <svg viewBox="0 0 340 210" width="100%" role="img" aria-label="The Virtual Boy Color headset">
+          <!-- soft red glow behind the headset -->
+          <ellipse cx="170" cy="130" rx="150" ry="60" fill="#e60012" opacity="0.15"/>
+          <!-- head strap -->
+          <path d="M50 95 Q170 -25 290 95" fill="none" stroke="#3a3a42" stroke-width="14" stroke-linecap="round"/>
+          <!-- headset body -->
+          <rect x="45" y="85" width="250" height="95" rx="26" fill="#26262c"/>
+          <rect x="45" y="85" width="250" height="42" rx="26" fill="#33333b"/>
+          <!-- signature red accent line -->
+          <rect x="65" y="168" width="210" height="5" rx="2.5" fill="#e60012"/>
+          <!-- the two lenses -->
+          <circle cx="125" cy="130" r="29" fill="#101014"/>
+          <circle cx="215" cy="130" r="29" fill="#101014"/>
+          <circle cx="125" cy="130" r="19" fill="#e60012" opacity="0.85"/>
+          <circle cx="215" cy="130" r="19" fill="#e60012" opacity="0.85"/>
+          <circle cx="118" cy="122" r="5" fill="white" opacity="0.7"/>
+          <circle cx="208" cy="122" r="5" fill="white" opacity="0.7"/>
+          <!-- power light -->
+          <circle cx="170" cy="163" r="4" fill="#ffffff" opacity="0.9"/>
+          <!-- side pads -->
+          <rect x="30" y="103" width="16" height="55" rx="8" fill="#3a3a42"/>
+          <rect x="294" y="103" width="16" height="55" rx="8" fill="#3a3a42"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- SPECS — the key features of the console                      -->
+  <!-- ============================================================ -->
+  <section class="specs">
+    <div class="container">
+      <p class="section-kicker">Hardware</p>
+      <h2 class="section-title">Engineered without compromise</h2>
+      <div class="card-grid">
+
+        <div class="spec-card">
+          <div class="spec-icon">🥽</div>
+          <h3>Modern Head-Mounted Design</h3>
+          <p>A lightweight, comfortable headset that fits like today's best
+             VR hardware — a complete redesign of the 1995 original.</p>
+        </div>
+
+        <div class="spec-card">
+          <div class="spec-icon">🔋</div>
+          <h3>60-Hour Battery Life</h3>
+          <p>Industry-leading endurance. Sixty hours of continuous play
+             on a single charge — a new benchmark for portable hardware.</p>
+        </div>
+
+        <div class="spec-card">
+          <div class="spec-icon">⚡</div>
+          <h3>Hybrid Power System</h3>
+          <p>A wirelessly charged internal battery works alongside standard
+             batteries, switching over seamlessly so play never stops.</p>
+        </div>
+
+        <div class="spec-card">
+          <div class="spec-icon">🤝</div>
+          <h3>Co-Developed with Nintendo</h3>
+          <p>Built in partnership with Nintendo, combining decades of
+             hardware expertise with Electronic Games' bold vision.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- GAMES — our games lineup                                     -->
+  <!-- The first game is the big FEATURED game. When more games     -->
+  <!-- exist, add them as smaller "game-card" blocks in the         -->
+  <!-- card-grid below (there's a hidden template to copy!).        -->
+  <!-- ============================================================ -->
+  <section class="games" id="games">
+    <div class="container">
+      <p class="section-kicker">Software</p>
+      <h2 class="section-title">Games lineup</h2>
+
+      <!-- ⭐ THE FEATURED GAME — the star of the show -->
+      <div class="featured-game">
+        <!-- The box art lives in the "static" folder next to this file -->
+        <img class="featured-cover" src="static/supermarioadventure-cover.png"
+             alt="Super Mario Adventure box art">
+        <div class="featured-info">
+          <span class="badge">World Premiere</span>
+          <p class="game-tag">Launch Title · Virtual Boy Color Exclusive</p>
+          <h3>Super Mario Adventure</h3>
+          <p>Mario's biggest adventure yet surrounds you in full-color,
+             head-mounted 3D. Jump, run, and explore like never before.</p>
+          <p class="featured-credit">
+            Developed by <strong>Electronic Games</strong> ·
+            In partnership with Nintendo
+          </p>
+        </div>
+      </div>
+
+      <!-- More games go in this grid. There's a hidden template card  -->
+      <!-- below: to use it, delete the comment marks wrapping it      -->
+      <!-- (the line with just an arrow-open above the card and the    -->
+      <!-- one with an arrow-close below it) and it will appear!       -->
+      <div class="card-grid">
+        <!--
+        <div class="game-card">
+          <div class="game-cover cover-mario"><span>YOUR GAME<br>TITLE</span></div>
+          <div class="game-info">
+            <p class="game-tag">Coming Soon</p>
+            <h3>Your Game Name</h3>
+            <p>A short, exciting description of your game goes here.</p>
+          </div>
+        </div>
+        -->
+      </div>
+
+      <!-- The "coming soon" teaser banner. The empty dashed boxes are   -->
+      <!-- placeholder slots for future games — when a new game is real, -->
+      <!-- copy the game-card above and delete one slot here!            -->
+      <div class="teaser">
+        <p class="teaser-kicker"><span class="pulse-dot"></span> Coming Soon</p>
+        <h3>More titles in development</h3>
+        <p class="teaser-text">
+          The Electronic Games studio is hard at work on the next wave of
+          Virtual Boy Color exclusives. New announcements are on the way.
+        </p>
+        <div class="teaser-slots">
+          <div class="teaser-slot">?</div>
+          <div class="teaser-slot">?</div>
+          <div class="teaser-slot">?</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- NEWS — press releases and announcements                      -->
+  <!-- To add a new post: copy one whole <article> block, paste it  -->
+  <!-- ABOVE the others, and change the words!                      -->
+  <!-- ============================================================ -->
+  <section class="news" id="news">
+    <div class="container">
+      <p class="section-kicker">Newsroom</p>
+      <h2 class="section-title">Latest news</h2>
+
+      <article class="news-card">
+        <p class="news-date">July 2026 · Press Release</p>
+        <h3>Electronic Games and Nintendo announce hardware partnership</h3>
+        <p>
+          Electronic Games today announced a landmark partnership with Nintendo
+          to develop the <strong>Virtual Boy Color</strong>, a head-mounted
+          console that reimagines one of gaming's most storied platforms with
+          full-color visuals and an unprecedented 60-hour battery life.
+        </p>
+        <p>
+          "This is the biggest day in Electronic Games history," said the CEO
+          of Electronic Games. "The Virtual Boy deserved a second chance, and
+          together with Nintendo, we're giving it one."
+        </p>
+      </article>
+
+      <article class="news-card">
+        <p class="news-date">Earlier this year · Company News</p>
+        <h3>Norum Games becomes Electronic Games</h3>
+        <p>
+          The studio formerly known as Norum Games has officially rebranded as
+          <strong>Electronic Games</strong> — a new identity to match the
+          scale of its ambitions. The first of those ambitions was announced
+          shortly after.
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- ABOUT — the story of our company                             -->
+  <!-- ============================================================ -->
+  <section class="about" id="about">
+    <div class="container">
+      <p class="section-kicker">Company</p>
+      <h2 class="section-title">About Electronic Games</h2>
+      <div class="about-grid">
+        <div class="about-copy">
+          <p>
+            <strong>Electronic Games</strong> was founded as
+            <strong>Norum Games</strong>, an independent studio with a simple
+            mission: make games that are actually fun.
+          </p>
+          <p>
+            As the studio's ambitions grew, so did its name. Rebranded as
+            Electronic Games, the company caught the attention of Nintendo —
+            and a historic hardware partnership was born. The Virtual Boy
+            Color is only the beginning.
+          </p>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item"><span class="timeline-marker"></span> Founded as Norum Games</div>
+          <div class="timeline-item"><span class="timeline-marker"></span> Rebranded to Electronic Games</div>
+          <div class="timeline-item"><span class="timeline-marker"></span> Partnership with Nintendo announced</div>
+          <div class="timeline-item"><span class="timeline-marker"></span> Virtual Boy Color revealed</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- FOOTER — the very bottom of the page                         -->
+  <!-- ============================================================ -->
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-logo"><span class="logo-mark">E</span> ELECTRONIC GAMES</p>
+      <p>&copy; 2026 Electronic Games. Making games that are actually fun.</p>
+      <p class="footer-disclaimer">
+        This is a fan project made for fun — not affiliated with Nintendo.
+        Virtual Boy, Mario, and Nintendo are trademarks of Nintendo.
+      </p>
+    </div>
+  </footer>
+
+  <!-- This line loads our JavaScript file (the hidden click effect) -->
+  <script src="script.js"></script>
+</body>
+</html>
